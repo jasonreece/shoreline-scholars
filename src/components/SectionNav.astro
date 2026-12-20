@@ -43,6 +43,13 @@ const { sections } = Astro.props;
   };
   positionNav();
   window.addEventListener('resize', positionNav);
+  // The header's height shifts as web fonts load and when the mobile menu opens,
+  // so track its actual size rather than measuring once.
+  if ('ResizeObserver' in window && header) {
+    new ResizeObserver(positionNav).observe(header);
+  }
+  window.addEventListener('load', positionNav);
+  if (document.fonts?.ready) document.fonts.ready.then(positionNav);
 
   // Active state tracking via Intersection Observer
   const activeObserver = new IntersectionObserver(
