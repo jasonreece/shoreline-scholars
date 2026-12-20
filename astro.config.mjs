@@ -12,7 +12,8 @@ export default defineConfig({
   output: 'static',
 
   redirects: {
-    '/teen-tuesdays': '/teen-electives'
+    '/teen-tuesdays': '/tuesday-electives',
+    '/teen-electives': '/tuesday-electives'
   },
 
   vite: {
