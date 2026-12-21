@@ -8,76 +8,59 @@ const enrollFormUrl = 'https://tally.so/r/zxkbN0';
 
 const courses = [
   {
-    name: 'Flight Academy',
-    level: 'Level 1',
+    name: 'Biblical Studies',
+    ages: 'Ages 8 and up',
+    day: 'Tuesday',
+    time: '10:00 – 11:00 AM',
+    cost: '$200 per course',
+    description: 'Trace the parallels between the Old Testament and the New Testament — reading closely, asking good questions, and discovering how the two speak to each other.',
+  },
+  {
+    name: 'Algebra 1',
+    ages: 'Ages 10 and up',
     day: 'Tuesday',
     time: '10:00 – 11:00 AM',
     cost: '$240 per course',
-    description: 'Take your skills higher with advanced flight training, navigation, weather, and simulator time.',
+    description: 'Strengthen your Algebra 1 footing by working through equations, graphing, and key concepts together, using our curriculum as the guide.',
+  },
+  {
+    name: 'Intensive Writing',
+    ages: 'Ages 10 – 12',
+    day: 'Tuesday',
+    time: '11:00 AM – 12:00 PM',
+    cost: '$240 per course',
+    description: 'Explanatory essays, book reviews, resumes, and creative writing — with direct tutor feedback on grammar, spelling, and punctuation, and real practice in technical writing.',
+  },
+  {
+    name: 'Flight Academy',
+    ages: 'Ages 10 and up',
+    day: 'Tuesday',
+    time: '11:00 AM – 12:00 PM',
+    cost: '$240 per course',
+    description: 'Learn the fundamentals of aerodynamics, then work through take-offs and landings on our flight simulator.',
   },
   {
     name: 'Build Lab',
-    level: 'Level 1',
+    ages: 'Ages 10 and up',
     day: 'Tuesday',
     time: '11:00 AM – 12:00 PM',
     cost: '$280 per course',
-    costNote: 'Materials fee of $40 included',
-    description: 'Advance your skills with real-world projects, design, problem-solving, and hands-on construction.',
+    costNote: 'Materials included',
+    description: 'Construction basics and hands-on experience working with real tools — measuring, cutting, joining, and building something you can hold.',
   },
   {
     name: 'Electrical Engineering',
-    level: '',
+    ages: 'Ages 10 and up',
     day: 'Tuesday',
     time: '12:00 – 1:00 PM',
     cost: '$280 per course',
-    costNote: 'Materials fee included',
-    description: 'Learn the fundamentals of electricity, circuits, components, and engineering design through hands-on projects.',
-  },
-  {
-    name: 'Environmental Science',
-    level: '',
-    day: 'Tuesday',
-    time: '12:00 – 1:00 PM',
-    cost: '$240 per course',
-    description: 'Explore our local environment and gain a deeper understanding of ecosystems, conservation, and sustainability.',
-  },
-  {
-    name: 'Beyond the Canvas',
-    level: 'Art History & Art Projects',
-    day: 'Tuesday',
-    time: '1:00 – 2:00 PM',
-    cost: '$280 per course',
-    costNote: 'Materials fee included',
-    description: 'Explore art history while creating art inspired by different artists, cultures, movements, and time periods. After each lesson, students create their own original projects — including self-made art from recycled materials.',
-  },
-  {
-    name: 'Creative Writing',
-    level: '',
-    day: 'Tuesday',
-    time: '1:00 – 2:00 PM',
-    cost: '$240 per course',
-    description: 'Develop your unique voice through storytelling, character development, and creative expression.',
-  },
-  {
-    name: 'Introduction to Psychology',
-    level: '',
-    day: 'Tuesday',
-    time: '2:00 – 3:00 PM',
-    cost: '$240 per course',
-    description: 'Explore how we think, feel, and behave through foundational psychological theories and real-world applications.',
-  },
-  {
-    name: 'Digital Photography & Basic Photo Editing',
-    level: '',
-    day: 'Wednesday',
-    time: '2:15 – 3:15 PM',
-    cost: '$240 per course',
-    description: 'Learn to see like a photographer — composition, light, and camera fundamentals, plus the photo-editing basics that make your images shine.',
+    costNote: 'Materials included',
+    description: 'Explore electrical systems, circuit basics, and real-world engineering skills through hands-on projects.',
   },
 ];
 ---
 
-<Layout title="Tuesday Electives — Shoreline Scholars" description="Tuesday Electives for ages 13–16 on Florida's Space Coast. 8-week courses beginning January 2027: Flight Academy, Build Lab, Environmental Science, Creative Writing, Introduction to Psychology, and Digital Photography. Real skills. Brighter futures.">
+<Layout title="Tuesday Electives — Shoreline Scholars" description="Tuesday Electives for ages 10 and up on Florida's Space Coast. 8-week courses beginning January 5, 2027: Biblical Studies, Algebra 1, Intensive Writing, Flight Academy, Build Lab, and Electrical Engineering. Real skills. Brighter futures.">
   <Header />
 
   <!-- ═══ HERO ═══ -->
@@ -89,10 +72,10 @@ const courses = [
     <div class="relative z-10 max-w-3xl mx-auto">
       <h1 class="font-heading text-shell-white text-5xl md:text-6xl font-medium mb-4">Tuesday Electives</h1>
       <p class="font-body font-light text-shell-white/80 text-lg md:text-xl tracking-wide max-w-xl mx-auto">
-        Recommended ages 13&ndash;16
+        Recommended ages 10 and up
       </p>
       <p class="font-body font-light text-shell-white/70 text-sm mt-2 tracking-wide uppercase" style="letter-spacing: 0.12em;">
-        8-Week Courses &middot; Beginning January 2027
+        Tuesdays &middot; 8-Week Courses &middot; Beginning January 5, 2027
       </p>
     </div>
   </section>
@@ -106,10 +89,10 @@ const courses = [
       </div>
 
       <p class="text-[0.95rem] leading-relaxed mb-6 max-w-3xl mx-auto">
-        Tuesday Electives are built for older students who are ready to go deeper. Each 8-week elective gives teens room to explore their interests, build real-world skills, gain confidence, and make a difference — all in a small-group setting within a supportive community.
+        Tuesday Electives are built for students who are ready to go deeper. Each 8-week elective gives them room to explore their interests, build real-world skills, gain confidence, and make a difference — all in a small-group setting within a supportive community.
       </p>
       <p class="text-[0.95rem] leading-relaxed max-w-3xl mx-auto">
-        Classes run through the day on Tuesdays, with a Wednesday afternoon option — enroll in a single course or several, and build a week that fits your teen.
+        Classes run through the morning and midday on Tuesdays — enroll in a single course or several, and build a day that fits your student.
       </p>
     </div>
   </section>
@@ -128,7 +111,7 @@ const courses = [
             <div class="course-card-header">
               <h3 class="font-heading text-deep-sea text-xl">
                 {course.name}
-                {course.level && <span class="course-level">{course.level}</span>}
+                <span class="course-level">{course.ages}</span>
               </h3>
               <div class="course-meta">
                 <span class="time-pill">{course.day} &middot; {course.time}</span>
@@ -142,7 +125,7 @@ const courses = [
       </div>
 
       <p class="font-body text-driftwood text-sm text-center mt-10">
-        Tuesdays &amp; Wednesdays &middot; 8 weeks &middot; Recommended ages 13&ndash;16 &middot; Small-group learning
+        Tuesdays &middot; 8 weeks &middot; Recommended ages 10 and up &middot; Small-group learning
       </p>
 
       <figure class="mt-16 max-w-2xl mx-auto">
@@ -166,7 +149,7 @@ const courses = [
         <div class="w-16 h-0.5 bg-sea-glass mx-auto"></div>
       </div>
       <p class="text-[0.95rem] leading-relaxed mb-6 max-w-xl mx-auto">
-        Choose one class or several — enrollment is per course, so your teen's week is yours to design.
+        Choose one class or several — enrollment is per course, so your student's Tuesday is yours to design.
       </p>
       <p class="font-body text-driftwood text-sm mb-10 max-w-xl mx-auto">
         After you enroll, we'll follow up with an invoice for your selected courses.
