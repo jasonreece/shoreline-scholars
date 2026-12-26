@@ -8,20 +8,28 @@ const enrollFormUrl = 'https://tally.so/r/zxkbN0';
 
 const courses = [
   {
+    name: 'Flight Academy',
+    ages: 'Ages 10 and up',
+    day: 'Tuesday',
+    time: '10:00 – 11:00 AM',
+    cost: '$240 per course',
+    description: 'Learn the principles of aerodynamics, then put them to work in hands-on flight training — take-offs, landings, and real stick time on our flight simulator.',
+  },
+  {
     name: 'Biblical Studies',
     ages: 'Ages 8 and up',
     day: 'Tuesday',
     time: '10:00 – 11:00 AM',
     cost: '$200 per course',
-    description: 'Trace the parallels between the Old Testament and the New Testament — reading closely, asking good questions, and discovering how the two speak to each other.',
+    description: 'Explore key themes and parallels between the Old Testament and the New Testament, deepening your understanding of Scripture and its unified message.',
   },
   {
     name: 'Algebra 1',
     ages: 'Ages 10 and up',
     day: 'Tuesday',
-    time: '10:00 – 11:00 AM',
+    time: '11:00 AM – 12:00 PM',
     cost: '$240 per course',
-    description: 'Strengthen your Algebra 1 footing by working through equations, graphing, and key concepts together, using our curriculum as the guide.',
+    description: 'Build a stronger foundation in Algebra 1 by reviewing equations, graphing, and key concepts through guided practice and collaborative learning with our curriculum.',
   },
   {
     name: 'Intensive Writing',
@@ -29,15 +37,7 @@ const courses = [
     day: 'Tuesday',
     time: '11:00 AM – 12:00 PM',
     cost: '$240 per course',
-    description: 'Explanatory essays, book reviews, resumes, and creative writing — with direct tutor feedback on grammar, spelling, and punctuation, and real practice in technical writing.',
-  },
-  {
-    name: 'Flight Academy',
-    ages: 'Ages 10 and up',
-    day: 'Tuesday',
-    time: '11:00 AM – 12:00 PM',
-    cost: '$240 per course',
-    description: 'Learn the fundamentals of aerodynamics, then work through take-offs and landings on our flight simulator.',
+    description: 'Develop confident, skilled writing through explanatory essays, book reviews, resumes, and creative writing. Strengthen grammar, spelling, and punctuation, receive direct tutor feedback, and build real-world technical writing skills.',
   },
   {
     name: 'Build Lab',
@@ -46,7 +46,7 @@ const courses = [
     time: '11:00 AM – 12:00 PM',
     cost: '$280 per course',
     costNote: 'Materials included',
-    description: 'Construction basics and hands-on experience working with real tools — measuring, cutting, joining, and building something you can hold.',
+    description: 'Gain practical construction skills through hands-on projects, tool safety, and the fundamentals of building and design.',
   },
   {
     name: 'Electrical Engineering',
@@ -57,10 +57,26 @@ const courses = [
     costNote: 'Materials included',
     description: 'Explore electrical systems, circuit basics, and real-world engineering skills through hands-on projects.',
   },
+  {
+    name: 'Financial Literacy',
+    ages: 'Ages 10 and up',
+    day: 'Tuesday',
+    time: '12:00 – 1:00 PM',
+    cost: '$240 per course',
+    description: 'Build real-world financial skills for the future — the basics of economics, investing, interest rates and loan terms, budgeting, and long-term planning. Taught by a banker, broker, and finance professional with a finance degree.',
+  },
+  {
+    name: 'Digital Photography',
+    ages: 'Ages 10 and up',
+    day: 'Wednesday',
+    time: '2:15 – 3:15 PM',
+    cost: '$240 per course',
+    description: 'Learn the fundamentals of digital photography — camera settings, composition, lighting, and photo editing — and create images that say something.',
+  },
 ];
 ---
 
-<Layout title="Tuesday Electives — Shoreline Scholars" description="Tuesday Electives for ages 10 and up on Florida's Space Coast. 8-week courses beginning January 5, 2027: Biblical Studies, Algebra 1, Intensive Writing, Flight Academy, Build Lab, and Electrical Engineering. Real skills. Brighter futures.">
+<Layout title="Electives — Shoreline Scholars" description="Elective courses for ages 10 and up on Florida's Space Coast. 8-week specialty courses beginning February 2 and 3, 2027: Flight Academy, Biblical Studies, Algebra 1, Intensive Writing, Build Lab, Electrical Engineering, Financial Literacy, and Digital Photography. Real skills. Brighter futures.">
   <Header />
 
   <!-- ═══ HERO ═══ -->
@@ -70,12 +86,12 @@ const courses = [
       style="background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 50%);">
     </div>
     <div class="relative z-10 max-w-3xl mx-auto">
-      <h1 class="font-heading text-shell-white text-5xl md:text-6xl font-medium mb-4">Tuesday Electives</h1>
+      <h1 class="font-heading text-shell-white text-5xl md:text-6xl font-medium mb-4">Electives</h1>
       <p class="font-body font-light text-shell-white/80 text-lg md:text-xl tracking-wide max-w-xl mx-auto">
-        Recommended ages 10 and up
+        Specialty courses &middot; Recommended ages 10 and up
       </p>
       <p class="font-body font-light text-shell-white/70 text-sm mt-2 tracking-wide uppercase" style="letter-spacing: 0.12em;">
-        Tuesdays &middot; 8-Week Courses &middot; Beginning January 5, 2027
+        8-Week Courses &middot; Beginning February 2 &amp; 3, 2027
       </p>
     </div>
   </section>
@@ -89,10 +105,10 @@ const courses = [
       </div>
 
       <p class="text-[0.95rem] leading-relaxed mb-6 max-w-3xl mx-auto">
-        Tuesday Electives are built for students who are ready to go deeper. Each 8-week elective gives them room to explore their interests, build real-world skills, gain confidence, and make a difference — all in a small-group setting within a supportive community.
+        Our electives are built for students who are ready to go deeper. Each 8-week course gives them room to explore their interests, build real-world skills, gain confidence, and make a difference — all in a small-group setting within a supportive community.
       </p>
       <p class="text-[0.95rem] leading-relaxed max-w-3xl mx-auto">
-        Classes run through the morning and midday on Tuesdays — enroll in a single course or several, and build a day that fits your student.
+        Classes run through the morning and midday on Tuesdays, with a Wednesday afternoon option — enroll in a single course or several, and build a week that fits your student.
       </p>
     </div>
   </section>
@@ -125,17 +141,17 @@ const courses = [
       </div>
 
       <p class="font-body text-driftwood text-sm text-center mt-10">
-        Tuesdays &middot; 8 weeks &middot; Recommended ages 10 and up &middot; Small-group learning
+        Tuesdays &amp; Wednesdays &middot; 8 weeks &middot; Recommended ages 10 and up &middot; Small-group learning
       </p>
 
       <figure class="mt-16 max-w-2xl mx-auto">
         <img
-          src="/images/flyers/tuesday-electives-spring-2027.jpg"
-          alt="Shoreline Scholars Tuesday Electives flyer — 8-week courses beginning January 5: Biblical Studies, Algebra 1, Intensive Writing, Flight Academy, Build Lab, and Electrical Engineering"
+          src="/images/flyers/electives-spring-2027.jpg"
+          alt="Shoreline Scholars Elective Courses flyer — 8-week courses beginning February 2 and 3: Flight Academy, Biblical Studies, Algebra 1, Intensive Writing, Build Lab, Electrical Engineering, Financial Literacy, and Digital Photography"
           class="w-full rounded-2xl shadow"
         />
         <figcaption class="font-body text-driftwood text-xs uppercase tracking-wider text-center mt-4">
-          Tuesday Electives — Explore. Create. Build. Discover.
+          Elective Courses — Spring 2027
         </figcaption>
       </figure>
     </div>
@@ -149,7 +165,7 @@ const courses = [
         <div class="w-16 h-0.5 bg-sea-glass mx-auto"></div>
       </div>
       <p class="text-[0.95rem] leading-relaxed mb-6 max-w-xl mx-auto">
-        Choose one class or several — enrollment is per course, so your student's Tuesday is yours to design.
+        Choose one class or several — enrollment is per course, so your student's week is yours to design.
       </p>
       <p class="font-body text-driftwood text-sm mb-10 max-w-xl mx-auto">
         After you enroll, we'll follow up with an invoice for your selected courses.
@@ -173,7 +189,7 @@ const courses = [
 
   <CallToAction
     heading="A brighter tomorrow, rooted today."
-    description="Reach out to learn more about Tuesday Electives, upcoming programs, and ways to get involved with Shoreline Scholars."
+    description="Reach out to learn more about our electives, upcoming programs, and ways to get involved with Shoreline Scholars."
   />
 
   <Footer />
